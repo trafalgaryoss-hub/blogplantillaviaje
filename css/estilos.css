@@ -21,3 +21,42 @@ div.contenedor {
     width: 1200px ;
     margin: 0 auto;
 }
+/** NAVEGACION **/
+.navegacion {
+    width: 100%;
+    background-color: #006406;
+}
+
+nav {
+    width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav > ul > li {
+    float: left;
+}
+
+nav ul::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+nav ul li a {
+    display: inline-block;
+    width: 200px;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 20px;
+
+}
+
+nav ul li a:hover {
+    background-color: #0897;
+}
