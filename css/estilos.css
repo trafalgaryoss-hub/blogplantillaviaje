@@ -75,5 +75,22 @@ display: block;
 
 nav ul li:hover {
     background-color: rgba(19, 0, 228, 0.762);
+}
+
+/** contenido principal **/
+div.contenido {
+ content: '';
+ display: block;
+ clear: both;
+}
+
+main {
+ width: 70%;
+ float: left;
+ padding-right: 40px;
+}
+aside {
+    float: right;
+    width: 30%;
 
 }
