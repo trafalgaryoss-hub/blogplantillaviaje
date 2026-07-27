@@ -62,6 +62,7 @@ nav ul li a:hover {
 }
 
 /**segundo nivel**/
+/**Para que pueda separarse los sub nav, y añadirle colores**/
 nav ul ul {
     position: absolute;
     top: 100%;
@@ -89,8 +90,54 @@ main {
  float: left;
  padding-right: 40px;
 }
+/** ENTRADAS DE POSTS **/
+article {
+margin-top: 30px;
+}
+h2 {
+    color: #07046a;
+    margin-bottom: 20px;
+}
+article img {
+    float: left;
+    width: 300px;
+    margin-right: 30px;
+}
+article p {
+    line-height: 1.5;
+    text-align: justify;
+}
+.boton {
+    background-color: #07046a;
+    padding: 10px, 30px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase; /**CONVIERTE A MAYUSCULAS EL TEXTO**/
+    text-decoration: none; /**LE QUITA EL SUBRAYADO**/
+}
+/**SIDEBAR**/
 aside {
     float: right;
     width: 30%;
-
+    margin-top: 30px;
+}
+aside ul {
+    list-style: none;
+}
+aside ul li {
+    padding: 10px 0 10px 10px; /**para generar espacios entre elementos**/
+}
+aside ul li:hover {
+    background-color: #07046a;
+    cursor: pointer;
+}
+aside ul li a {
+    color: #07046a;
+    text-decoration: none;
+}
+aside ul li:hover a {
+    color: #ffffff;
+    text-decoration: none;
 }
