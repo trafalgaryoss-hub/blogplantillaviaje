@@ -1,5 +1,5 @@
 html {
-box-sizing: border-box
+box-sizing: border-box;
 }
 *, *:before, *:after {
 box-sizing: inherit;
@@ -109,7 +109,7 @@ article p {
 }
 .boton {
     background-color: #07046a;
-    padding: 10px, 30px;
+    padding: 10px 30px;
     display: inline-block;
     margin-top: 10px;
     font-weight: bold;
@@ -140,4 +140,45 @@ aside ul li a {
 aside ul li:hover a {
     color: #ffffff;
     text-decoration: none;
+}
+ /**FOOTER**/
+ footer {
+    background-color: #006406;
+    padding-top: 40px;
+    margin-top: 60px;
+    position: relative;
+    top: 30px;
+    clear: both;
+ }
+ footer h2 {
+    color: #ffffff;
+ }
+ footer .contenedor::after {
+content: '';
+display: block;
+clear: both;
+ }
+ footer div .nosotros {
+    float: left;
+    width: 30%;
+    color: #ffffff;
+ }
+
+footer div .menu {
+ float: right;
+ width: 40%;
+ text-align: right;
+}
+
+footer nav {
+    width: auto;
+}
+
+footer nav ul li a {
+    width: auto;
+}
+p.copyright {
+    padding: 20px 0;
+    text-align: center;
+    color: #ffffff;
 }
